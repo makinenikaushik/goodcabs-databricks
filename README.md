@@ -121,3 +121,47 @@ ORDER BY month_year;
 
 Kaushik Makineni  
 Email: makinenikaushik5@gmail.com
+
+## Dashboard
+
+### GoodCabs Performance Dashboard
+
+An interactive AI/BI dashboard with 13 visualizations tracking key transportation metrics.
+
+**Location**: `dashboards/GoodCabs_Performance_Dashboard.lvdash.json`
+
+#### Dashboard Features
+
+**📊 KPI Counters** (6 metrics):
+- Total Trips (355,921)
+- Total Revenue
+- Avg Trip Value
+- Avg Passenger Rating
+- Avg Driver Rating
+- Total Distance Traveled
+- Avg Trip Distance
+
+**📈 Trend Analysis**:
+- Revenue Trend (monthly line chart)
+- Trips Over Time (monthly line chart)
+
+**🏙️ City Analytics**:
+- Revenue by City (bar chart)
+- Performance by City (detailed table with trips, revenue, ratings)
+
+**👥 Passenger Insights**:
+- Trips by Passenger Category (new vs repeated)
+- Weekend vs Weekday Revenue comparison
+
+#### Data Source
+- **Dataset**: `transportation.gold.fact_trips`
+- **Metric View**: `goodcabs_metrics` with 7 dimensions and 7 measures
+
+#### How to Import Dashboard
+
+1. In Databricks, go to **SQL** → **Dashboards**
+2. Click **Import**
+3. Upload `dashboards/GoodCabs_Performance_Dashboard.lvdash.json`
+4. Ensure Unity Catalog table `transportation.gold.fact_trips` exists
+5. Refresh to view live data
+
